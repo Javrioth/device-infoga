@@ -1,0 +1,2 @@
+psutil
+tkinter  # Tkinter is generally built-in with Python, so you might not need to install it via pip.
